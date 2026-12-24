@@ -7,6 +7,6 @@ import { HealthModule } from './health/health.module.js';
 
 export class AppModule implements OnApplicationShutdown {
     onApplicationShutdown(signal?: string) {
-        console.log(`API stopped (${signal}`);
+        console.log(`API stopped (${signal})`);
     }
 }
